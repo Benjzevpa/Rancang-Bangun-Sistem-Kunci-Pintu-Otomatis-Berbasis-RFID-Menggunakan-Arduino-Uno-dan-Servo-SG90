@@ -68,20 +68,7 @@ String authorizedUID = "XX XX XX XX";  // ganti dengan UID kartu Anda
 | Kartu sama, pintu terbuka | `Akses Diterima - Pintu Tertutup` | → 0° | ✅ |
 | Kartu tidak terdaftar | `Akses Ditolak - Kartu Tidak Terdaftar` | diam di 0° | ✅ |
 
-## Keterbatasan
 
-- Hanya satu UID, tertulis langsung di kode.
-- Daya bergantung pada USB laptop. Servo yang menahan beban bisa menurunkan tegangan, jadi pemakaian lama butuh catu daya eksternal.
-- Tidak ada LED/buzzer, umpan balik hanya lewat Serial Monitor.
-- Pengujian baru kualitatif (3 skenario).
-
-## Rencana Pengembangan
-
-- [ ] LED hijau/merah dan buzzer
-- [ ] Catu daya eksternal (adaptor DC 7–9 V atau baterai)
-- [ ] Pengujian kuantitatif (waktu respons, jarak baca maksimum)
-- [ ] Solenoid door lock 12 V + relay 1-channel
-- [ ] ESP32 untuk pencatatan riwayat akses (IoT)
 
 ## Tim
 
